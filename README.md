@@ -1,4 +1,4 @@
-readme = r'''### 👋 Hi There! This is Omkar Shirole.
+👋 Hi There! This is Omkar Shirole.
 
 <p align="center">
   Welcome, the
