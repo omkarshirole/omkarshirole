@@ -24,12 +24,6 @@ ___
 * Currently exploring `Artificial Intelligence`, `Agentic AI`, `LLMs`, `MCP`, and cloud systems.
 * My strengths are rapid prototyping, problem-solving, product thinking, and learning new technologies by building.
 
-<p align="center">
-  <a href="https://gitroll.io/profile/u1sCS9tC9rzRFXBcPk9mQKIHNbQ42"><img src="https://gitroll.io/api/badges/profiles/v1/u1sCS9tC9rzRFXBcPk9mQKIHNbQ42?theme=midnight" alt="GitRoll Profile Badge" width="400" height="170"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-stats.shion.dev/api?username=omkarshirole&show_icons=true&count_private=true" alt="Omkar Shirole GitHub Stats" width="400" height="170">
-</p>
-
 ___
 
 #### 👁️‍🗨️ Find ME
