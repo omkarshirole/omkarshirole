@@ -13,81 +13,99 @@
 
 ___
 
-#### ✅ About ME
-
-* I am a final-year B.Tech IT student and Full-Stack Developer from Pune, India.
-* I enjoy turning ideas into real, usable products.
-* I build SaaS products, AI-powered applications, autonomous agents, automation systems, and developer tools.
-* Programming Languages: `Python`, `JavaScript`, `C++`, `SQL`.
-* Frontend: `React`, `HTML`, `CSS`, `Tailwind CSS`, `shadcn/ui`.
-* Backend: `Node.js`, `Supabase`, `Django`.
-* Currently exploring `Artificial Intelligence`, `Agentic AI`, `LLMs`, `MCP`, and cloud systems.
-* My strengths are rapid prototyping, problem-solving, product thinking, and learning new technologies by building.
-
-___
-
-#### 👁️‍🗨️ Find ME
-
-[![GitHub](https://img.shields.io/badge/GitHub-omkarshirole-353940?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omkarshirole)
-[![Email](https://img.shields.io/badge/Email-Gmail-353940?style=for-the-badge&labelColor=EA4335&logo=gmail&logoColor=white)](mailto:omkarshirole66@gmail.com)
-[![Website](https://img.shields.io/badge/Website-OFXSCENES-353940?style=for-the-badge&labelColor=000000&logo=googlechrome&logoColor=white)](https://ofxscenes.in/)
-
-___
-
-#### 🖨️ Workspace
-
-[![Windows](https://img.shields.io/badge/Windows_11-353940?style=for-the-badge&logo=windows11&logoColor=0078D4)](https://www.microsoft.com/windows/windows-11)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-<br>
-
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-
-<br>
-
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
-[![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-
-<br>
-
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
-
-___
-
-#### 🚀 What I Build
-
-* SaaS products and full-stack web applications
-* AI-powered tools and autonomous agents
-* Automation workflows and API integrations
-* Developer tools and productivity systems
-* Modern, responsive user experiences
-
-___
-
-#### 🧠 Currently Exploring
-
-`Agentic AI` • `LLMs` • `MCP` • `AI Automation` • `Cloud Systems` • `Product Engineering`
-
-___
-
-#### 📌 Featured Projects
-
-* [AI Travel Planning Agent](https://github.com/omkarshirole/Al-Travel-Planning-Agent)
-* [Autonomous Code Review Agent](https://github.com/omkarshirole/Autonomous-Code-Review-Agent)
-* [ChaiDoo](https://github.com/omkarshirole/ChaiDoo)
-* [Orbit](https://github.com/omkarshirole/Orbit)
-* [AI Project Gallery](https://github.com/omkarshirole/AI-Project-Gallery)
-
-___
+<h1 align="center">Omkar Shirole</h1>
 
 <p align="center">
-  <b>Building products with code + AI 🚀</b>
+  <b>Full-Stack Developer &nbsp;|&nbsp; AI Applications &nbsp;|&nbsp; SaaS Products</b><br>
+  Pune, India
+</p>
+
+<p align="center">
+  <a href="mailto:omkarshirole66@gmail.com"><img src="https://img.shields.io/badge/Email-omkarshirole66%40gmail.com-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://ofxscenes.in/"><img src="https://img.shields.io/badge/Live_Product-ofxscenes.in-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="ofxscenes.in"></a>
+  <a href="https://github.com/omkarshirole"><img src="https://img.shields.io/badge/GitHub-omkarshirole-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <!-- <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Omkar_Shirole-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> -->
+</p>
+
+---
+
+## Profile
+
+I am a final-year B.Tech Information Technology student at JSPM University, Pune, and a full-stack developer focused on building production software. My work spans SaaS platforms, retrieval-augmented AI systems, autonomous agents and developer tooling. I take products from initial concept through architecture, implementation and deployment, and I currently operate a live platform with active users.
+
+**Core strengths:** product engineering, rapid prototyping, system design for small teams, and applied AI integration.
+
+---
+
+## Selected Work
+
+### ofxscenes &nbsp;&middot;&nbsp; [ofxscenes.in](https://ofxscenes.in/)
+**Live production platform**
+A scenepack distribution platform for video editors. Designed, built and maintained end to end, including catalogue management, content delivery and hosting.
+`React` `Supabase` `Vercel`
+
+### LexiAI &nbsp;&middot;&nbsp; [Repository](https://github.com/omkarshirole/lexiai)
+**Legal research assistant**
+A retrieval-augmented system that answers legal questions strictly from user-supplied documents, reducing hallucination risk in a high-stakes domain. Delivered as a web application and a cross-platform mobile app.
+`FastAPI` `Gemini` `RAG` `React Native` `Expo` `TypeScript`
+
+### ReviewPilot &nbsp;&middot;&nbsp; [Repository](https://github.com/omkarshirole/Autonomous-Code-Review-Agent)
+**Automated code review platform**
+Analyses GitHub repositories, archives and diffs to identify bugs, security vulnerabilities and maintainability issues, combining rule-based checks with LLM review.
+`TypeScript` `LLMs` `GitHub API`
+
+### Orbit &nbsp;&middot;&nbsp; [Repository](https://github.com/omkarshirole/Orbit)
+**Order tracking hub**
+Synchronises order confirmations from Gmail and tracks shipments in real time through carrier webhooks. Built with encrypted token storage and row-level security.
+`Next.js` `Supabase Realtime` `AfterShip` `AES-256` `PostgreSQL RLS`
+
+### AI Travel Planning Agent &nbsp;&middot;&nbsp; [Repository](https://github.com/omkarshirole/Al-Travel-Planning-Agent)
+**Autonomous trip planner**
+<!-- One sentence: what the agent plans, and what makes it useful. -->
+`TypeScript` `AI Agents`
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, C++, SQL |
+| **Frontend** | React, Next.js, React Native, Expo, Tailwind CSS, shadcn/ui |
+| **Backend** | Node.js, FastAPI, Django, REST APIs, Webhooks |
+| **Data** | Supabase, PostgreSQL, Row-Level Security, Realtime |
+| **AI / ML** | LLM integration, Retrieval-Augmented Generation, AI agents, Model Context Protocol (MCP), Gemini |
+| **Cloud & DevOps** | Vercel, AWS, Git, GitHub |
+| **Foundations** | Data structures and algorithms, operating systems, data analytics |
+
+---
+
+## Current Focus
+
+- Taking LexiAI from academic project to a deployable product
+- Agentic systems and Model Context Protocol servers
+- Cloud architecture and production reliability
+
+---
+
+## Education
+
+**B.Tech, Information Technology**
+JSPM University, Pune &nbsp;&middot;&nbsp; Expected 2026
+
+---
+
+## Availability
+
+Open to **full-time software engineering roles**, **internships** and **freelance engagements** in full-stack development, AI applications and automation.
+
+Contact: **[omkarshirole66@gmail.com](mailto:omkarshirole66@gmail.com)**
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omkarshirole&show_icons=true&hide_border=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkarshirole&layout=compact&hide_border=true&theme=default&langs_count=6" alt="Top languages">
 </p>
