@@ -31,7 +31,7 @@ ___
 
 ## Profile
 
-I am a final-year B.Tech Information Technology student at JSPM University, Pune, and a full-stack developer focused on building production software. My work spans SaaS platforms, retrieval-augmented AI systems, autonomous agents and developer tooling. I take products from initial concept through architecture, implementation and deployment, and I currently operate a live platform with active users.
+Final-year B.Tech IT student at JSPM University, Pune, and full-stack developer building production-ready applications, AI systems, and developer tools.
 
 **Core strengths:** product engineering, rapid prototyping, system design for small teams, and applied AI integration.
 
