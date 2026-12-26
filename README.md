@@ -13,8 +13,6 @@
 
 ___
 
-<h1 align="center">Omkar Shirole</h1>
-
 <p align="center">
   <b>Full-Stack Developer &nbsp;|&nbsp; AI Applications &nbsp;|&nbsp; SaaS Products</b><br>
   Pune, India
