@@ -100,12 +100,3 @@ JSPM University, Pune &nbsp;&middot;&nbsp; Expected 2026
 Open to **full-time software engineering roles**, **internships** and **freelance engagements** in full-stack development, AI applications and automation.
 
 Contact: **[omkarshirole66@gmail.com](mailto:omkarshirole66@gmail.com)**
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omkarshirole&show_icons=true&hide_border=true&theme=default&include_all_commits=true&count_private=true" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omkarshirole&layout=compact&hide_border=true&theme=default&langs_count=6" alt="Top languages">
-</p>
